@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>나의 마음 구름 유형 — 오푸아나</title>
+<meta name="description" content="타고난 기질은 구름 유형으로, 지난 일주일 스트레스는 마음 날씨로 알려 드려요. 심리검사 해석을 해 온 오푸아나 대표가 만든 3분 자기 돌봄 결과지.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="나의 마음 구름 유형 ☁️ — 오푸아나">
+<meta property="og:description" content="질문 25개로 알아보는 내 마음 구름, 스트레스 신호, 나에게 맞는 3분 루틴까지.">
+<meta name="theme-color" content="#BCD3E6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Poor+Story&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#FAF8F4,#18202C);--ink:light-dark(#43302E,#F1ECE4);--soft:light-dark(#7A6461,#B9B0A6);
+--sky:light-dark(#BCD3E6,#3B5571);--pale:light-dark(#E3ECF4,#222D3C);--sun:light-dark(#F7E3A0,#E9CF78);
+--line:light-dark(#43302E,#F1ECE4);--card:light-dark(#FFFFFF,#1F2938);--rule:light-dark(#E6DED6,#33405280)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p,li,.qtext{text-wrap:pretty}
+h1,h2,h3{font-family:"Gowun Batang",serif;font-weight:700;line-height:1.25;margin:0}
+h1{font-size:clamp(32px,8vw,48px)}h2{font-size:clamp(23px,5.5vw,30px)}h3{font-size:19px}
+p{margin:0 0 .75em}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.hand{font-family:"Poor Story",cursive}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;border:2px solid var(--line);background:var(--ink);color:var(--bg);font-weight:700;font-size:17px;text-decoration:none;transition:transform .12s ease,opacity .15s ease}
+.btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.sun{background:var(--sun);color:#43302E;border-color:#43302E}
+
+/* intro */
+#intro .sky{background:var(--sky);min-height:42vh;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;padding:24px 0 12px}
+#intro .sky svg{width:min(100%,760px);height:auto;display:block}
+.brand-pill{position:absolute;top:16px;left:50%;transform:translateX(-50%);background:rgba(250,248,244,.88);color:#43302E;font-size:12px;font-weight:700;letter-spacing:.08em;padding:5px 14px;border-radius:999px;border:1px solid rgba(67,48,46,.15);backdrop-filter:blur(6px)}
+#intro .body{padding-top:26px;padding-bottom:48px}
+#intro .lead{font-size:17px;margin:14px 0 20px}
+.expert-badge{display:flex;align-items:flex-start;gap:10px;background:var(--pale);border-radius:16px;padding:13px 16px;margin-bottom:20px;font-size:14px;line-height:1.5}
+.expert-badge b{display:block;font-size:15px;margin-bottom:2px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.facts li{background:var(--card);border:1.5px solid var(--rule);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--soft);font-weight:500}
+.small{font-size:13px;color:var(--soft)}
+
+/* quiz */
+#quiz{min-height:100vh;display:flex;flex-direction:column;padding-bottom:32px}
+.bar{height:6px;background:var(--pale);position:sticky;top:0;z-index:10}.bar i{display:block;height:100%;background:var(--ink);transition:width .25s ease}
+.qtop{display:flex;justify-content:space-between;align-items:center;padding:14px 0;color:var(--soft);font-size:14px}
+.qtop button{background:none;border:0;min-height:44px;padding:0 4px;color:var(--soft);font-weight:500}
+.qsec{display:inline-block;font-size:14px;font-weight:700;margin-bottom:12px;padding:5px 13px;border-radius:999px;background:var(--pale)}
+.qtext{font-family:"Gowun Batang",serif;font-size:clamp(21px,5.3vw,27px);font-weight:700;line-height:1.42;margin-bottom:24px;min-height:3em}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;min-height:54px;padding:11px 18px;border-radius:16px;border:1.5px solid var(--rule);background:var(--card);text-align:start;font-size:16px;transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--ink)}
+.opt.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dot{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid currentColor}
+.opt.on .dot{background:var(--sun);border-color:var(--sun)}
+.pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pair .opt{flex-direction:column;justify-content:center;text-align:center;min-height:124px;font-size:16px}
+.pair .opt b{font-family:"Gowun Batang",serif;font-size:19px;margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chipg{margin-bottom:16px}.chipg h3{font-size:14px;font-family:"Noto Sans KR";margin-bottom:8px;color:var(--soft)}
+.chip{min-height:42px;padding:0 15px;border-radius:999px;border:1.5px solid var(--rule);background:var(--card);font-size:14.5px;transition:all .15s}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:500}
+.next{margin-top:20px;width:100%}
+
+/* result */
+#result .hero{background:var(--sky);padding:26px 0 36px;text-align:center}
+#result .hero svg{width:100%;max-width:460px;height:auto;display:block;margin:0 auto 4px}
+.kicker{font-size:15px;font-weight:500;margin-bottom:6px;opacity:.85}
+.tag{font-family:"Poor Story",cursive;font-size:24px;margin:8px 0 0}
+.kw-row{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
+.kw{font-size:13px;font-weight:700;padding:4px 11px;border-radius:999px;background:rgba(250,248,244,.82);color:#43302E}
+.weather{display:inline-flex;gap:8px;align-items:center;margin-top:16px;padding:8px 16px;border-radius:999px;background:var(--bg);font-weight:700;font-size:15px}
+.meme-card{margin-top:16px;background:var(--card);border:1.5px solid var(--rule);border-radius:18px;padding:16px 18px;text-align:left}
+.meme-card .mlabel{font-size:12px;font-weight:700;color:var(--soft);letter-spacing:.04em;margin-bottom:4px}
+.meme-card p{margin:0;font-size:16px;font-weight:500}
+
+section.r{padding:32px 0;border-bottom:1px solid var(--rule)}
+section.r h2{margin-bottom:14px}
+.axes{display:grid;gap:18px;margin-top:8px}
+.ax .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ax .top b{font-size:17px}.ax .top span{font-size:14px;color:var(--soft)}
+.track{height:12px;border-radius:99px;background:var(--pale);margin:6px 0;overflow:hidden}
+.track i{display:block;height:100%;border-radius:99px;background:var(--ink)}
+.ax.top1 .track i{background:var(--sun);box-shadow:inset 0 0 0 2px var(--ink)}
+.ax p{font-size:15px;margin:0}
+ul.list,.refs{margin:0;padding:0;list-style:none}
+ul.list li,.refs li{position:relative;padding-inline-start:1em;margin-bottom:6px}
+ul.list li::before,.refs li::before{content:"";position:absolute;inset-inline-start:0;top:.7em;width:5px;height:5px;border-radius:50%;background:currentColor}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:560px){.two{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--pale);border-radius:18px;padding:18px 20px}
+.box h3{margin-bottom:8px}
+.match-box{background:var(--card);border:1.5px solid var(--rule);border-radius:18px;padding:18px 20px}
+.match-box .mtag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--sun);color:#43302E;margin-bottom:8px}
+.match-box .mtag.warn{background:var(--pale);color:var(--ink)}
+.match-box h3{margin-bottom:6px}
+.match-box p{margin:0;font-size:15px;color:var(--soft)}
+
+.gauge{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:10px 0 14px}
+.gauge div{text-align:center;font-size:13px;padding:8px 2px;border-radius:10px;background:var(--pale);color:var(--soft)}
+.gauge div.on{background:var(--ink);color:var(--bg);font-weight:700}
+.chan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0 14px}
+.chan div{background:var(--pale);border-radius:14px;padding:12px;text-align:center}
+.chan div.on{background:var(--sun);color:#43302E}
+.chan b{display:block;font-size:24px;font-family:"Gowun Batang",serif}
+
+.steps{display:grid;gap:12px;counter-reset:s}
+.step{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1.5px solid var(--rule);border-radius:18px;padding:16px}
+.step .min{font-family:"Gowun Batang",serif;font-weight:700;font-size:15px;background:var(--sun);color:#43302E;border-radius:12px;text-align:center;padding:10px 0}
+.step b{display:block;margin-bottom:4px}
+.affirm{font-family:"Poor Story",cursive;font-size:25px;line-height:1.4;text-align:center;padding:14px 0 4px}
+.brand-bridge{margin-top:16px;background:var(--pale);border-radius:18px;padding:18px 20px}
+.brand-bridge b{display:block;font-size:16px;margin-bottom:4px}
+.brand-bridge p{font-size:14.5px;margin:0 0 10px;color:var(--soft)}
+.brand-bridge a{display:inline-flex;align-items:center;font-weight:700;font-size:14.5px;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+
+.quick{margin-top:24px;background:var(--pale);border:1.5px solid var(--rule);border-radius:20px;padding:20px}
+.quick b{font-family:"Gowun Batang",serif;font-size:20px;display:block;margin-bottom:6px}
+.quick .btn{width:100%;margin-top:12px;background:var(--sun);color:#43302E;border-color:#43302E}
+.quick a.sub{display:inline-flex;min-height:44px;align-items:center;color:var(--ink);font-size:15px;margin-top:4px}
+
+.share{background:var(--ink);color:var(--bg);padding:36px 0}
+.share h2{color:var(--bg)}
+.share .btn{background:var(--sun);color:#43302E;border-color:var(--sun)}
+.share .btn.ghost{background:transparent;color:var(--bg);border-color:var(--bg)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.code{display:block;margin:14px 0 0;padding:14px 16px;border-radius:14px;background:#ffffff14;font-size:14.5px;white-space:pre-wrap}
+#storyImg{display:block;width:min(100%,300px);border-radius:16px;margin:16px 0 10px;border:2px solid var(--bg)}
+
+details{margin-top:14px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+.refs{font-size:14px;color:var(--soft);margin-top:6px}
+.tip{margin-top:14px;border-inline-start:4px solid var(--sun);padding:4px 0 4px 14px}
+.tip b{display:block;margin-bottom:2px}
+.ways{display:grid;gap:12px;margin-top:6px}
+.way{background:var(--card);border:1.5px solid var(--rule);border-radius:18px;padding:16px 18px}
+.way h3{font-size:18px;margin-bottom:6px}
+.way .why{color:var(--soft);font-size:15px;margin-bottom:6px}
+.way .how{margin:0}
+.way.first{border-color:var(--ink);box-shadow:0 0 0 2px var(--sun)}
+.way .badge{display:inline-block;font-size:13px;font-weight:700;background:var(--sun);color:#43302E;border-radius:99px;padding:2px 10px;margin-bottom:8px}
+.avoid{margin-top:16px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-size:14.5px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:100;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<main id="intro">
+  <div class="sky">
+    <span class="brand-pill">OPUANA · 마음 돌봄 리추얼</span>
+    <svg id="introSvg" viewBox="0 0 760 360" role="img" aria-label="다섯 가지 구름 낙서"></svg>
+  </div>
+  <div class="wrap body">
+    <h1>나의 마음 구름 유형</h1>
+    <p class="lead">타고난 성향(기질)은 <b>구름 유형</b>으로, 요즘 스트레스가 얼마나 쌓였는지는 <b>마음 날씨</b>로 알려 드려요. 지칠 때 어떤 신호가 먼저 오는지, 내 기질에 맞는 해소법과 3분 루틴까지 담았어요.</p>
+    <div class="expert-badge">
+      <span>🧠</span>
+      <div>
+        <b>심리검사 해석·상담을 해 온 오푸아나 대표가 직접 설계했어요</b>
+        단순 재미용 테스트가 아니라, 기질과 지각된 스트레스 이론을 바탕으로 25문항에 맞춰 촘촘히 풀어냈어요.
+      </div>
+    </div>
+    <ul class="facts"><li>질문 25개</li><li>약 3~4분</li><li>결과 이미지 저장 가능</li></ul>
+    <button class="btn" id="startBtn" type="button" style="width:100%;max-width:320px">테스트 시작하기</button>
+    <p class="small" style="margin-top:16px">답은 어디에도 보내거나 저장하지 않고, 이 화면 안에서만 계산돼요. 병을 진단하는 검사가 아니라 나를 돌아보는 자기 돌봄용 결과지예요.</p>
+  </div>
+</main>
+
+<main id="quiz" hidden>
+  <div class="bar"><i id="barFill" style="width:0"></i></div>
+  <div class="wrap" style="flex:1;width:100%">
+    <div class="qtop"><button type="button" id="backBtn">← 이전</button><span id="count"></span></div>
+    <div class="qsec" id="qsec"></div>
+    <div class="qtext" id="qtext"></div>
+    <div id="qbody"></div>
+  </div>
+</main>
+
+<main id="result" hidden>
+  <div class="hero">
+    <div class="wrap">
+      <svg id="resSvg" viewBox="0 0 520 240" role="img" aria-label="내 구름 낙서"></svg>
+      <div class="kicker">나의 마음 구름 유형은</div>
+      <h1 id="rName"></h1>
+      <p class="tag" id="rTag"></p>
+      <div class="kw-row" id="rKw"></div>
+      <div class="weather" id="rWeather"></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <section class="r">
+      <h2>나는 이런 사람이에요</h2>
+      <p id="rAbout"></p>
+      <p id="rSecond"></p>
+      <div class="meme-card">
+        <div class="mlabel">요즘 지칠 때 내 모습 한 줄</div>
+        <p id="rMeme"></p>
+      </div>
+    </section>
+
+    <section class="r">
+      <h2>나의 기질 네 가지</h2>
+      <p class="small">0~100점이에요. 점수가 높다고 좋은 게 아니라, 그 성향이 나에게 얼마나 강한지를 보여 줘요. 가장 높은 점수가 내 구름 유형이 돼요.</p>
+      <div class="axes" id="rAxes"></div>
+    </section>
+
+    <section class="r">
+      <h2>함께할 때 좋은 구름 · 조심할 구름</h2>
+      <div class="two">
+        <div class="match-box">
+          <span class="mtag">잘 맞는 구름</span>
+          <h3 id="rGoodN"></h3>
+          <p id="rGoodT"></p>
+        </div>
+        <div class="match-box">
+          <span class="mtag warn">조금 조심할 구름</span>
+          <h3 id="rCareN"></h3>
+          <p id="rCareT"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="r">
+      <h2>잘하는 것과 지치는 때</h2>
+      <div class="two">
+        <div class="box"><h3>이런 걸 잘해요</h3><ul class="list" id="rStr"></ul></div>
+        <div class="box"><h3>이럴 때 지쳐요</h3><ul class="list" id="rWhen"></ul></div>
+      </div>
+      <h3 style="margin-top:22px">스트레스가 쌓이면 이렇게 돼요</h3>
+      <p id="rLooks"></p>
+      <p class="box" style="margin-top:12px"><b>조심할 점</b><br><span id="rTrap"></span></p>
+    </section>
+
+    <section class="r">
+      <h2>지난 일주일 마음 날씨</h2>
+      <div class="gauge" id="rGauge"></div>
+      <p id="rWText"></p>
+      <div class="tip"><b id="rTipH"></b><span id="rTip"></span></div>
+      <h3 style="margin-top:20px">지칠 때 신호가 먼저 오는 곳</h3>
+      <div class="chan" id="rChan"></div>
+      <p id="rChanText"></p>
+    </section>
+
+    <section class="r">
+      <h2 id="rWaysH"></h2>
+      <p id="rWaysLead"></p>
+      <div class="ways" id="rWays"></div>
+      <div class="box avoid"><h3>이건 잠깐 기분만 바꿔요</h3><p class="small" style="margin:0 0 8px">당장은 풀리는 것 같아도 이 유형을 더 지치게 하기 쉬운 방법이에요.</p><ul class="list" id="rAvoid"></ul></div>
+      <p id="rStyle" style="margin-top:16px"></p>
+    </section>
+
+    <section class="r">
+      <h2>나를 위한 3분 루틴</h2>
+      <p>세안 직후 3분. 바르고, 숨 쉬고, 마음을 한 줄 적어요.</p>
+      <div class="steps" id="rSteps"></div>
+      <p class="affirm" id="rAffirm"></p>
+      <div class="brand-bridge">
+        <b>왜 ‘세안 직후 3분’일까요?</b>
+        <p>오푸아나의 첫 제품 ‘0단계 세럼(판테놀 20%)’은 거창한 스킨케어 대신, 하루 3분 숨 쉬며 나에게 집중하는 이 루틴을 위해 만들어졌어요.</p>
+        <a href="https://smartstore.naver.com/opuana" target="_blank" rel="noopener">오푸아나 브랜드 구경하기 →</a>
+      </div>
+      <div class="quick">
+        <b>대표의 1:1 해석 편지 받기</b>
+        <span>오푸아나 카카오 채널을 추가하고 채팅창에 <strong id="qName"></strong>이라고 보내 주세요. 심리검사 해석을 해 온 대표가 내 구름에 맞춘 편지로 직접 답장해 드려요.</span>
+        <a class="btn" id="quickBtn" href="https://pf.kakao.com/_CxoxneX/friend" target="_blank" rel="noopener">유형 복사하고 카카오 채널 추가하기</a>
+        <a class="sub" href="https://pf.kakao.com/_CxoxneX/chat" target="_blank" rel="noopener">이미 친구 추가했다면, 채팅창 바로 열기 →</a>
+      </div>
+    </section>
+  </div>
+
+  <div class="share">
+    <div class="wrap">
+      <h2>친구에게 공유하기 · 오푸아 크루 1기</h2>
+      <p style="margin-top:10px">아래 결과 텍스트를 복사해 카카오 채널로 보내주시면 점수까지 보고 더 자세히 답장해 드려요. 1월 5일부터 모집하는 <b>오푸아 크루 1기</b> 소식도 카카오 친구에게 가장 먼저 알려 드려요.</p>
+      <span class="code" id="rCode"></span>
+      <div class="row">
+        <button class="btn" id="copyBtn" type="button">결과 텍스트 복사</button>
+        <button class="btn ghost" id="linkBtn" type="button">테스트 링크 복사</button>
+        <a class="btn ghost" href="https://pf.kakao.com/_CxoxneX/chat" target="_blank" rel="noopener">카카오로 결과 보내기</a>
+      </div>
+      <h3 style="margin-top:30px;color:var(--bg)">인스타 스토리에 올리기</h3>
+      <p>스트레스 점수는 빼고, 내 구름 유형과 키워드만 깔끔하게 담았어요. 저장 후 <b>@opuana_official</b>을 태그해 주시면 찾아가 볼게요!</p>
+      <img id="storyImg" alt="내 마음 구름 결과 이미지">
+      <div class="row">
+        <button class="btn" id="saveBtn" type="button">스토리 이미지 저장·공유</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section class="r" style="border:0">
+      <button class="btn ghost" id="againBtn" type="button">처음부터 다시 하기</button>
+      <details>
+        <summary>이 결과지는 어떻게 만들었나요</summary>
+        <ul class="refs">
+          <li>기질을 네 가지(새로움을 찾는 힘, 미리 살피는 힘, 사람에게서 얻는 힘, 끝까지 가는 힘)로 나눠 보는 방식은 Cloninger의 기질 모델(1993)을 참고했어요. 문항은 오푸아나가 새로 쓴 것이고 TCI 검사 문항이 아니에요.</li>
+          <li>마음 날씨는 '일이 얼마나 많았나'보다 '감당할 수 있다고 느꼈나'를 날수로 묻는 지각된 스트레스 관점(Cohen 외, 1983; Lazarus &amp; Folkman, 1984)을 따랐어요.</li>
+          <li>내쉬는 숨을 길게 하는 호흡(Zaccaro 외, 2018), 감정을 글로 적기(Pennebaker, 1997), 나에게 친구처럼 말 걸기(Neff, 2003) 연구를 루틴에 담았어요.</li>
+          <li>재미와 자기 돌봄을 위한 결과지예요. 정확한 기질·성격 검사는 표준화된 검사와 전문가 해석으로 받아 보세요.</li>
+        </ul>
+      </details>
+      <p class="small" style="margin-top:20px">오푸아나(OPUANA) · 세안 직후 3분, 바르고 숨 쉬고 마음을 적는 리추얼</p>
+    </section>
+  </div>
+</main>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+
+/* ---------- 문항 (25문항 유지) ---------- */
+const LIK = ['전혀 아니에요','아닌 편이에요','반반이에요','그런 편이에요','매우 그래요'];
+const FREQ = ['없었어요 (0일)','1~2일','3~4일','5~6일','매일'];
+const Q = [
+  // 1. 기질 (16문항: 4축 × 4문항)
+  {s:'기질',a:'exp',t:'처음 가 보는 동네나 가게에 들어가 보는 게 설레요.'},
+  {s:'기질',a:'cau',t:'일이 잘못될 경우를 미리 여러 번 떠올려 봐요.'},
+  {s:'기질',a:'con',t:'가까운 사람의 기분이 달라지면 금방 알아채요.'},
+  {s:'기질',a:'per',t:'한번 시작한 일은 힘들어도 끝을 보려고 해요.'},
+  {s:'기질',a:'exp',t:'같은 일을 오래 반복하면 금방 지루해져요.'},
+  {s:'기질',a:'cau',t:'낯선 사람이 많은 자리에 가기 전에는 긴장돼요.'},
+  {s:'기질',a:'con',t:'마음을 털어놓을 사람이 있으면 훨씬 힘이 나요.'},
+  {s:'기질',a:'per',t:'당장 보상이 없어도 꾸준히 해 나갈 수 있어요.'},
+  {s:'기질',a:'exp',t:'하고 싶은 게 생기면 오래 고민하지 않고 일단 해 봐요.'},
+  {s:'기질',a:'cau',t:'피곤함이 쉽게 쌓이고, 회복하는 데 시간이 걸려요.'},
+  {s:'기질',a:'con',t:'고맙다는 말이나 인정을 들으면 오래 기분이 좋아요.'},
+  {s:'기질',a:'per',t:'지쳐도 "조금만 더" 하면서 계속하는 편이에요.'},
+  {s:'기질',a:'exp',r:1,t:'익숙하고 정해진 방식이 가장 편해요.'},
+  {s:'기질',a:'cau',r:1,t:'결과를 모르는 일이 있어도 "어떻게든 되겠지" 하고 넘겨요.'},
+  {s:'기질',a:'con',r:1,t:'다른 사람이 나를 어떻게 보는지 별로 신경 쓰이지 않아요.'},
+  {s:'기질',a:'per',r:1,t:'하다가 재미가 없어지면 쉽게 손을 놓아요.'},
+  // 2. 스트레스 (최근 일주일 5문항)
+  {s:'지난 일주일',k:'str',t:'해야 할 일에 비해 시간이나 체력이 부족하다고 느낀 날이 며칠이었나요?'},
+  {s:'지난 일주일',k:'str',t:'예상하지 못한 일 때문에 마음이 불편했던 날은요?'},
+  {s:'지난 일주일',k:'str',t:'잠자리에 누워서도 생각이 계속 떠올라 잠들기 어려웠던 날은요?'},
+  {s:'지난 일주일',k:'str',t:'작은 일에도 짜증이 나거나 눈물이 날 것 같았던 날은요?'},
+  {s:'지난 일주일',k:'str',r:1,t:'하루를 내가 원하는 대로 보냈다고 느낀 날은요?'},
+  // 3. 신호 (1문항)
+  {s:'지난 일주일',k:'sig',t:'지칠 때 나에게 나타난 변화를 모두 골라 주세요.'},
+  // 4. 회복 (3문항)
+  {s:'회복',k:'rec',id:'who',t:'지친 날, 더 도움이 되는 쪽은?',o:[['혼자','조용히 혼자 있기'],['함께','누군가와 이야기하기']]},
+  {s:'회복',k:'rec',id:'body',t:'몸이 더 잘 풀리는 쪽은?',o:[['움직이기','걷기·스트레칭'],['가만히 쉬기','눕기·따뜻한 물로 씻기']]},
+  {s:'회복',k:'rec',id:'mind',t:'생각이 많을 때 더 편해지는 쪽은?',o:[['적어 보기','글로 적어서 정리하기'],['잠시 잊기','음악 듣기·멍 때리기']]}
+];
+const SIG = [
+  {g:'body',n:'몸',items:['어깨·목이 굳어요','잠이 얕아져요','피부가 예민하게 느껴져요','입맛이 달라져요','머리가 아프거나 속이 불편해요']},
+  {g:'mind',n:'마음',items:['생각이 맴돌아요','쉽게 짜증이 나요','기운이 없어요','불안이 올라와요','나를 자꾸 탓해요']},
+  {g:'act',n:'행동',items:['자꾸 미뤄요','폰을 오래 봐요','사람을 피해요','일을 더 붙잡아요','늦게까지 안 자요']}
+];
+
+/* ---------- 결과 글 ---------- */
+const AX = {
+  exp:{n:'새로움을 찾는 힘',lv:['익숙한 것이 편해요. 새로운 일은 충분히 알아본 뒤 천천히 시작해요.','새로운 것과 익숙한 것을 상황에 맞게 골라요.','새로운 것에 먼저 끌려요. 매일 같은 일이 반복되면 쉽게 답답해져요.'],
+       sec:'두 번째로 높은 건 "새로움을 찾는 힘"이에요. 답답한 날엔 안 가 본 길로 걷기 같은 작은 변화가 도움이 돼요.'},
+  cau:{n:'미리 살피는 힘',lv:['걱정이 적고 낙관적이에요. 가끔은 문제가 생긴 걸 늦게 알아챌 수 있어요.','필요할 때만 조심하고, 대체로 편하게 움직여요.','미리 살피고 대비해요. 걱정과 피로가 쉽게 쌓이니 쉬는 시간을 꼭 챙겨 주세요.'],
+       sec:'두 번째로 높은 건 "미리 살피는 힘"이에요. 시작하기 전에 한 번 더 확인해서 실수가 적어요.'},
+  con:{n:'사람에게서 얻는 힘',lv:['혼자 있는 시간에 힘이 나고, 남의 반응에 크게 신경 쓰지 않아요.','사람과 함께하는 시간과 혼자 있는 시간이 둘 다 필요해요.','사람과 함께할 때 힘이 나고, 남의 기분을 잘 알아채요. 그만큼 남의 말에 영향도 많이 받아요.'],
+       sec:'두 번째로 높은 건 "사람에게서 얻는 힘"이에요. 힘든 날엔 믿는 사람과 이야기하는 게 큰 도움이 돼요.'},
+  per:{n:'끝까지 가는 힘',lv:['재미있을 때 잘 몰입해요. 일을 짧게 나눠서 하면 더 오래 이어 가요.','필요한 만큼 버티고, 지치면 쉴 줄도 알아요.','끝까지 해내는 힘이 커요. 대신 쉬어야 할 때를 놓치기 쉬워요.'],
+       sec:'두 번째로 높은 건 "끝까지 가는 힘"이에요. 한번 정한 루틴은 오래 이어 갈 수 있어요.'}
+};
+const TY = {
+  exp:{n:'새털구름',tag:'새로운 걸 보면 먼저 움직이는 사람',
+    kw:['#호기심_만렙','#일단_해봄','#반복은_질색'],
+    meme:'지칠수록 자꾸 새 판을 벌이거나 갑자기 장바구니를 채우다 방전되는 편이에요.',
+    good:['양떼구름','아이디어를 내면 신나게 맞장구쳐 주고, 같이 움직일 때 에너지가 배가 돼요.'],
+    care:['안개구름','한쪽은 "일단 하자", 한쪽은 "잠깐만 검토하자" 해서 속도가 엇갈릴 수 있어요.'],
+    about:'새로운 것을 만나면 마음이 먼저 움직이는 사람이에요. 호기심이 많고 시작이 빨라서, 새로운 아이디어를 자주 내요. 대신 매일 같은 일을 반복하면 쉽게 답답해져요.',
+    str:['처음 해 보는 일 앞에서도 빨리 움직여요','막힌 상황에서 다른 길을 잘 찾아요','분위기를 가볍고 즐겁게 바꿔요'],
+    when:['하루하루가 똑같이 반복될 때','정해진 대로만 해야 할 때','하고 싶은 게 많은데 시간이 묶여 있을 때'],
+    looks:'스트레스가 쌓이면 새 일을 자꾸 벌이거나, 갑자기 뭔가 사고 먹고 떠나고 싶어져요. 이것저것 하느라 정작 쉬지 못한 채 하루가 끝나기도 해요.',
+    trap:'자극적인 걸 하면 쉰 것 같지만, 실제로는 더 지칠 수 있어요. 쉬는 시간과 노는 시간을 나눠 보세요.',
+    line:'오늘 처음 알아차린 것 하나를 적어요.',
+    aff:'멈춰 있는 시간도 나에게 새로운 경험이 될 수 있어요.'},
+  cau:{n:'안개구름',tag:'일이 생기기 전에 먼저 살피는 사람',
+    kw:['#시뮬레이션_장인','#조용한_배려','#걱정_메모러'],
+    meme:'잠들기 직전 "아까 그 말 괜찮았나?" 하면서 이불 속에서 100가지 경우의 수를 돌리는 편이에요.',
+    good:['두루마리구름','말없이 묵묵히 버텨 주고, 흔들리지 않는 안정감을 줘서 마음이 놓여요.'],
+    care:['새털구름','예고 없이 일을 벌이는 새털구름 옆에 있으면 나 혼자 뒷수습 걱정이 커져요.'],
+    about:'일이 어떻게 흘러갈지 미리 그려 보고 대비하는 사람이에요. 조심성 덕분에 실수가 적고, 남이 못 본 위험을 먼저 알아채요. 대신 걱정이 한번 시작되면 생각이 잘 꺼지지 않고, 몸도 쉽게 지쳐요.',
+    str:['꼼꼼하게 준비해서 믿고 맡길 수 있어요','위험 신호를 남보다 빨리 알아채요','말과 행동이 신중해 관계에서 실수가 적어요'],
+    when:['앞일이 불확실하고 정보가 부족할 때','낯선 사람·장소에 갑자기 놓일 때','쉬지 못한 채 일정이 이어질 때'],
+    looks:'스트레스가 쌓이면 최악의 경우를 계속 떠올리고, 잠들기 전 생각이 맴돌아요. 어깨가 굳고 쉽게 피곤해지며, 결정을 미루게 되기도 해요.',
+    trap:'걱정을 많이 하면 준비가 된다고 느끼지만, 걱정만 하고 아무것도 못 하는 날이 생길 수 있어요.',
+    line:'걱정 하나와, 그중 내가 할 수 있는 한 가지를 적어요.',
+    aff:'다 대비하지 않아도 괜찮아요. 오늘은 여기까지면 충분해요.'},
+  con:{n:'양떼구름',tag:'사람에게서 힘을 얻는 사람',
+    kw:['#눈치_백단','#다정함_충전','#거절이_어려움'],
+    meme:'남들 앞에서는 "나 완전 괜찮아!" 웃고 집에 와서 연락 다 끊고 방전되는 편이에요.',
+    good:['새털구름','밝은 에너지에 같이 웃게 되고, 내 작은 배려도 크게 고마워해 줘요.'],
+    care:['두루마리구름','내 감정 표현이 상대에겐 무덤덤하게 넘어가는 것 같아 서운해질 수 있어요.'],
+    about:'남의 기분을 잘 알아채고, 사람과 함께할 때 힘이 나는 사람이에요. 다정한 말 한마디를 오래 기억하고, 누군가 힘들어 보이면 먼저 다가가요. 대신 다른 사람 기분이 안 좋으면 내 하루도 같이 무거워지기 쉬워요.',
+    str:['상대의 작은 변화를 금방 알아채요','함께 있는 사람을 편하게 만들어요','고마움을 표현하고 관계를 오래 이어 가요'],
+    when:['가까운 사람과 오해가 생겼을 때','내 노력이 알아봐지지 않을 때','혼자 감당해야 하는 일이 길어질 때'],
+    looks:'스트레스가 쌓이면 상대의 말과 표정을 계속 되짚고, 거절을 못 해 내 일이 밀려요. 괜찮은 척 웃고 돌아와서 혼자 지치기도 해요.',
+    trap:'남을 챙기느라 내 일과 내 기분을 늘 뒤로 미루기 쉬워요.',
+    line:'오늘 나에게 고마웠던 점 하나를 적어요.',
+    aff:'다른 사람을 아끼는 만큼, 나도 아껴 줘도 돼요.'},
+  per:{n:'두루마리구름',tag:'한번 시작하면 끝까지 가는 사람',
+    kw:['#일단_버팀','#책임감_과부하','#쉼표_까먹음'],
+    meme:'몸살 기운이 와도 "오늘 치만 딱 끝내고 쉬자" 하다가 진짜 눕게 되는 편이에요.',
+    good:['안개구름','서로 말하지 않아도 자기 몫을 깔끔하게 챙겨서 가장 편한 파트너가 돼요.'],
+    care:['비늘구름','그날그날 기준이 달라 보이는 비늘구름의 흐름을 맞추느라 속으로 지칠 수 있어요.'],
+    about:'한번 마음먹은 일은 끝까지 해내는 사람이에요. 결과가 늦게 와도 꾸준히 쌓아 갈 줄 알아서, 믿음직하다는 말을 자주 들어요. 대신 지쳐도 멈추지 않아서, 몸이 먼저 신호를 보낼 때까지 버티기도 해요.',
+    str:['오래 걸리는 일을 포기하지 않아요','맡은 일을 책임지고 마무리해요','작은 습관을 꾸준히 이어 가요'],
+    when:['노력해도 결과가 보이지 않을 때','계획이 중간에 갑자기 바뀔 때','쉬는 게 뒤처지는 것처럼 느껴질 때'],
+    looks:'스트레스가 쌓이면 일을 더 붙잡고, 쉬는 시간에도 할 일을 떠올려요. 완벽하게 못 한 부분이 오래 마음에 남기도 해요.',
+    trap:'"조금만 더"를 반복하다 보면 쉬는 걸 잊기 쉬워요. 지친 걸 몸이 먼저 알려 줄 때까지 버티지 마세요.',
+    line:'오늘 해낸 일 하나를, 아무리 작아도 적어요.',
+    aff:'멈추는 것도 계속 가기 위한 일이에요.'},
+  bal:{n:'비늘구름',tag:'여러 모습을 고루 가진 사람',
+    kw:['#올라운더','#눈치껏_적응','#내마음_미궁'],
+    meme:'여기저기 다 맞춰주다 정작 "나 지금 뭐 하고 싶지?" 하면 한참 고민하게 되는 편이에요.',
+    good:['비늘구름','상황에 따라 유연하게 맞추는 결이 비슷해서 어떤 날이든 무난하게 잘 맞아요.'],
+    care:['두루마리구름','한 번 정한 규칙을 끝까지 밀고 가는 상대와 있으면 답답함을 느낄 수 있어요.'],
+    about:'네 가지 기질 점수가 비슷한 사람이에요. 상황에 따라 다른 모습을 꺼내 쓸 수 있어서 새 환경에 빨리 적응해요. 대신 내가 진짜 원하는 게 뭔지 헷갈리는 날도 있어요.',
+    str:['상황에 맞게 유연하게 움직여요','여러 사람의 입장을 고루 이해해요','한쪽으로 치우치지 않고 균형을 잡아요'],
+    when:['여러 역할이 한꺼번에 몰릴 때','모두에게 맞추다 내가 뭘 원하는지 모르게 될 때','쉬어야 할지 더 해야 할지 모를 때'],
+    looks:'스트레스가 쌓이면 이것저것 조금씩 손대다 하루가 끝나고, 끝낸 일이 없는 것 같은 기분이 들어요.',
+    trap:'다 괜찮은 척하다 지친 걸 늦게 알아차리기 쉬워요.',
+    line:'지금 내 마음을 한 단어로 적어요.',
+    aff:'여러 모습의 나, 모두 나예요.'}
+};
+const WX = [
+  {n:'맑음',t:'부담이 크지 않은 한 주였어요. 지금의 생활 리듬을 지켜 주는 작은 루틴을 이어 가 보세요. 무엇이 나를 편하게 했는지 적어 두면, 힘든 날 다시 꺼내 쓸 수 있어요.'},
+  {n:'뭉게구름',t:'할 일에 비해 쉬는 시간이 조금 부족해요. 지금처럼 신호가 작을 때 3분을 챙기면 금방 회복돼요.'},
+  {n:'흐림',t:'피로와 부담이 쌓이는 중이에요. 이번 주는 할 일 하나를 덜어 내고, 잠드는 시간부터 먼저 지켜 보세요.'},
+  {n:'비구름',t:'마음이 많이 지쳐 있어요. 기준을 낮추고, 믿는 사람에게 지금 상태를 한 줄이라도 알려 주세요. 이 상태가 길어지면 전문가와 이야기해 보는 것도 좋은 회복 방법이에요.'},
+  {n:'천둥구름',t:'혼자 감당하기 버거울 만큼 부담이 커요. 이런 상태가 2주 넘게 이어지거나 잠·식사·일상이 어렵다면 가까운 정신건강복지센터나 전문가 상담을 꼭 받아 보세요. 마음이 위험하게 느껴질 땐 109(24시간 자살예방 상담전화)에 전화할 수 있어요.'}
+];
+const WLEAD={
+  exp:'새로움을 찾는 힘이 큰 사람은 매일 같은 일이 반복되는 것만으로도 지쳐요. 가만히 쉬기보다 작은 변화와 움직임으로 풀리는 편이에요.',
+  cau:'미리 살피는 힘이 큰 사람은 걱정이 머릿속에서 돌면서 커지고, 긴장이 몸에 쌓여요. 걱정을 밖으로 꺼내고 몸을 안심시키는 방법이 잘 맞아요.',
+  con:'사람에게서 힘을 얻는 사람은 말로 나눌 때 빨리 회복돼요. 대신 남을 챙기느라 생긴 피로는 혼자만의 시간으로 따로 풀어 줘야 해요.',
+  per:'끝까지 가는 힘이 큰 사람은 지쳐도 멈추지 않아서, 쉬는 것도 일정처럼 정해 둬야 지켜져요. 몸의 긴장을 푸는 방법이 특히 잘 맞아요.',
+  bal:'기질이 고르게 섞인 사람은 한 가지 방법만 쓰면 금방 질려요. 내 상태를 먼저 알아차리고, 그날 맞는 방법을 골라 쓰는 게 좋아요.'
+};
+const WAYS={
+  exp:{ways:[
+    ['작은 새로움 넣기','단조로움 자체가 스트레스가 되는 기질이에요.','출근길 하나 바꾸기, 처음 가 보는 카페, 안 먹어 본 메뉴. 하루에 하나면 충분해요.'],
+    ['몸을 크게 움직이기','에너지가 남아 있을 때 가만히 있으면 오히려 답답해져요.','빠르게 20분 걷기, 계단 오르기, 음악 틀고 크게 스트레칭하기.'],
+    ['끝낼 수 있는 일 하나 끝내기','벌여 둔 일이 많으면 머릿속이 시끄러워져요.','10분 안에 끝나는 일 하나를 골라 완전히 끝내고, 목록에서 지워요.'],
+    ['하고 싶은 것 목록 적기','지금 당장 못 하는 답답함을 나중의 계획으로 바꿔 줘요.','"언젠가 해 볼 것"을 노트에 적고, 이번 달에 할 것 하나만 골라요.']],
+    avoid:['충동 쇼핑, 야식처럼 바로 기분을 바꾸는 자극','지칠 때 새 일을 더 벌이기']},
+  cau:{ways:[
+    ['걱정 적고 나누기','걱정은 머릿속에 있을 때 가장 커져요.','걱정을 모두 적은 뒤 "내가 할 수 있는 것"과 "없는 것"으로 나누고, 할 수 있는 것 하나만 오늘 해요.'],
+    ['내쉬는 숨 길게 쉬기','긴장으로 몸이 쉽게 굳는 기질이에요. 내쉬는 숨이 길면 몸이 편해져요.','4초 들이쉬고 6초 내쉬기를 1분 동안. 어깨가 내려가는 걸 느껴 보세요.'],
+    ['걱정 시간 정해 두기','걱정을 아예 안 하려고 하면 더 떠올라요.','하루 15분을 "걱정 시간"으로 정하고, 그 밖에 떠오른 걱정은 메모만 해 두었다가 그 시간에 봐요.'],
+    ['매일 같은 저녁 순서','정해진 순서가 많을수록 마음이 놓이는 기질이에요.','씻기, 바르기, 불 끄기를 매일 같은 순서로. 잠들기 1시간 전엔 뉴스와 업무 메시지를 꺼요.']],
+    avoid:['밤늦게 검색으로 정보 더 찾기','결정을 계속 미루기']},
+  con:{ways:[
+    ['믿는 사람에게 털어놓기','말로 나누면 회복이 빠른 기질이에요.','"오늘 좀 힘들었어" 한 줄이면 돼요. 해결책 말고 들어 달라고 먼저 말해 보세요.'],
+    ['나에게 친구처럼 말하기','남에게는 다정한데 나에게는 엄격하기 쉬워요.','친구가 같은 일을 겪었다면 뭐라고 해 줄지 적고, 그 말을 나에게 그대로 해 줘요.'],
+    ['부탁 하나 거절해 보기','거절을 못 해서 쌓이는 피로가 커요.','"이번엔 어려워, 다음에 도울게"처럼 짧은 거절 문장을 미리 정해 두고 써 봐요.'],
+    ['아무에게도 맞추지 않는 30분','남의 기분을 계속 읽다 보면 나도 모르게 지쳐요.','알림을 끄고 혼자 좋아하는 걸 해요. 누구의 반응도 신경 쓰지 않는 시간이에요.']],
+    avoid:['상대의 메시지나 SNS를 다시 보며 되짚기','괜찮은 척 약속을 더 잡기']},
+  per:{ways:[
+    ['끝나는 시간 정하기','끝까지 가는 힘이 크면 멈추는 신호가 따로 필요해요.','일을 시작할 때 "몇 시까지"를 정하고 알람을 맞춰요. 알람이 울리면 하던 줄까지만 하고 닫아요.'],
+    ['몸의 긴장 풀기','버티는 동안 목과 어깨에 긴장이 쌓여요.','따뜻한 물로 씻고, 목과 어깨를 5분 동안 천천히 늘려 줘요.'],
+    ['해낸 일 적기','못 한 일만 보이면 쉬어도 쉰 것 같지 않아요.','오늘 해낸 일 세 가지를 아무리 작아도 적어요.'],
+    ['쉬는 것도 일정에 넣기','"할 일"로 적어야 지키는 기질이에요.','일주일에 반나절은 아무 계획 없는 시간으로 달력에 먼저 적어 둬요.']],
+    avoid:['쉬는 날 밀린 일 처리하기','완벽해질 때까지 붙잡고 있기']},
+  bal:{ways:[
+    ['오늘 하나만 고르기','여러 역할을 다 하려다 지치기 쉬워요.','아침에 "오늘 꼭 할 것 하나"만 적고, 그걸 하면 오늘은 잘한 날로 쳐요.'],
+    ['기분을 한 단어로 말하기','내 상태를 늦게 알아차리기 쉬운 기질이에요.','하루 세 번, 지금 기분을 "피곤", "설렘"처럼 한 단어로 말해 봐요.'],
+    ['쉬는 방법 번갈아 쓰기','한 가지 방법만 쓰면 금방 질려요.','혼자 쉬는 날과 사람 만나는 날, 움직이는 날과 가만히 쉬는 날을 번갈아 정해 봐요.'],
+    ['가장 높은 기질의 방법 빌려 쓰기','점수가 비슷해도 그중 조금 더 높은 쪽이 있어요.','위 점수에서 가장 높은 기질의 구름 유형이 쓰는 해소법부터 해 보세요.']],
+    avoid:['모든 부탁에 다 응하기','이것저것 조금씩만 손대기']}
+};
+const FIRST={exp:[0,2,1],cau:[1,0,3],con:[3,2,0],per:[3,0,1],bal:[2,0,1]};
+const TIP={
+  exp:['지금은 에너지가 남는 때예요. 새로운 걸 시작하기 좋지만, 동시에 벌인 일이 세 개를 넘지 않게 해 주세요.','흐린 날의 새털구름은 지루함과 피로가 같이 와요. 새 일을 벌이기보다 끝낼 수 있는 일 하나를 끝내 보세요.','많이 지친 새털구름은 자극으로 기분을 바꾸려 하기 쉬워요. 이번 주는 새로운 것보다 몸을 움직이고 잠을 먼저 챙겨 주세요.'],
+  cau:['마음이 편한 지금, 걱정이 생길 때 쓸 방법을 미리 연습해 두세요. 숨 4-6 세기를 하루 한 번 해 두면 힘든 날 바로 꺼내 쓸 수 있어요.','흐린 날의 안개구름은 걱정이 밤까지 이어지기 쉬워요. 걱정 적기는 자기 직전 말고 저녁 먹은 뒤에 해 보세요.','많이 지친 안개구름에겐 모든 게 위험해 보일 수 있어요. 큰 결정은 며칠 미뤄도 괜찮아요. 매일 같은 저녁 순서로 잠부터 지켜 주세요.'],
+  con:['여유가 있는 지금, 고마운 사람에게 먼저 연락해 보세요. 이렇게 이어 둔 사람들이 힘든 날 기댈 곳이 돼요.','흐린 날의 양떼구름은 남의 부탁과 기분까지 떠안기 쉬워요. 이번 주는 부탁 하나를 거절해 보는 것부터 해 보세요.','많이 지친 양떼구름은 괜찮은 척하다 혼자 무너지기 쉬워요. 오늘 믿는 사람에게 꼭 털어놓아 주세요. 한 줄이면 충분해요.'],
+  per:['꾸준함이 잘 이어지는 때예요. 지금 쉬는 날을 달력에 미리 넣어 두면, 힘든 날 버티기만 하지 않아도 돼요.','흐린 날의 두루마리구름은 더 열심히 해서 이겨 내려 해요. 이번 주는 끝나는 시간 정하기부터 지켜 주세요.','많이 지친 두루마리구름은 몸이 먼저 멈추게 만들 수 있어요. 오늘은 할 일 하나를 내일로 넘기고, 몸의 긴장부터 풀어 주세요.'],
+  bal:['균형이 잘 잡힌 때예요. 무엇이 나를 편하게 하는지 지금 적어 두면, 힘든 날 다시 꺼내 쓸 수 있어요.','흐린 날의 비늘구름은 이것저것 하다 지치기 쉬워요. 오늘 꼭 할 것 하나만 골라 보세요.','많이 지친 비늘구름은 내가 뭘 원하는지조차 모르게 돼요. 지금 기분을 한 단어로 말하는 것부터 해 보세요.']
+};
+const CH = {
+  body:'신호가 몸으로 먼저 와요. 머리보다 몸이 먼저 지친 걸 알려 줘요. 어깨, 잠, 피부 컨디션 같은 변화를 "쉬라는 알림"으로 받아 주세요.',
+  mind:'신호가 마음으로 먼저 와요. 생각이 많아지고 기분이 먼저 오르내려요. 지금 감정에 이름을 붙이고 적어 보면 크기가 줄어들어요.',
+  act:'신호가 행동으로 먼저 와요. 일을 미루거나, 폰을 오래 보거나, 오히려 일을 더 붙잡는 식으로 나타나요. 그 행동을 탓하기보다 "지쳤다"는 신호로 읽어 주세요.',
+  none:'요즘 눈에 띄는 신호가 거의 없어요. 지금처럼 잘 지내는 때의 나를 기억해 두세요.'
+};
+
+/* ---------- 구름 낙서 ---------- */
+function rng(seed){let s=seed>>>0||1;return()=>(s=(s*1664525+1013904223)>>>0)/4294967296}
+function blob(cx,cy,rx,ry,r,n=9){
+  const pts=[];for(let i=0;i<n;i++){const a=i/n*Math.PI*2,k=1+(r()-.5)*.38+(Math.sin(a*2+r()*3))*.08;pts.push([cx+Math.cos(a)*rx*k,cy+Math.sin(a)*ry*k*(Math.sin(a)>0?.72:1)])}
+  let d='';for(let i=0;i<n;i++){const p0=pts[(i-1+n)%n],p1=pts[i],p2=pts[(i+1)%n],p3=pts[(i+2)%n];
+    if(!i)d+=`M${p1[0].toFixed(1)} ${p1[1].toFixed(1)}`;
+    d+=`C${(p1[0]+(p2[0]-p0[0])/6).toFixed(1)} ${(p1[1]+(p2[1]-p0[1])/6).toFixed(1)} ${(p2[0]-(p3[0]-p1[0])/6).toFixed(1)} ${(p2[1]-(p3[1]-p1[1])/6).toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`}
+  return d+'Z'}
+function wisp(x,y,len,r){let d=`M${x} ${y}`;const seg=5;for(let i=1;i<=seg;i++){const nx=x+len*i/seg,ny=y-i*len*.04+(r()-.5)*10;d+=` Q${(nx-len/seg/2).toFixed(1)} ${(ny-12+r()*6).toFixed(1)} ${nx.toFixed(1)} ${ny.toFixed(1)}`}
+  return d+` q12 -6 6 -18`}
+function wave(x,y,len,r){let d=`M${x} ${y}`;for(let i=0;i<6;i++){d+=` q${(len/12).toFixed(1)} ${(-6-r()*4).toFixed(1)} ${(len/6).toFixed(1)} ${((r()-.5)*3).toFixed(1)}`}return d}
+function star(x,y,s){return `M${x} ${y-s}L${x} ${y+s}M${x-s} ${y}L${x+s} ${y}`}
+function cloudPaths(type,cx,cy,sc,seed){
+  const r=rng(seed),P=[];
+  if(type==='exp'){for(let i=0;i<3;i++)P.push(wisp(cx-90*sc,cy-30*sc+i*28*sc,170*sc,r))}
+  else if(type==='cau'){P.push(blob(cx,cy-14*sc,92*sc,30*sc,r,10));for(let i=0;i<3;i++)P.push(wave(cx-110*sc+i*14*sc,cy+26*sc+i*16*sc,200*sc-i*30*sc,r))}
+  else if(type==='con'){[[-62,4,34],[-18,-14,38],[30,-4,36],[70,12,28],[-30,30,26],[18,32,28]].forEach(([dx,dy,s])=>P.push(blob(cx+dx*sc,cy+dy*sc,s*sc,s*.8*sc,r,8)))}
+  else if(type==='per'){P.push(blob(cx,cy,130*sc,34*sc,r,12));P.push(`M${cx-70*sc} ${cy} q20 -14 40 0 t40 0 t40 0 t30 0`)}
+  else{for(let i=0;i<9;i++){const dx=((i%3)-1)*64+(r()-.5)*16,dy=(Math.floor(i/3)-1)*34+(r()-.5)*10;P.push(blob(cx+dx*sc,cy+dy*sc,22*sc,15*sc,r,7))}}
+  return P}
+function svgCloud(type,cx,cy,sc,seed,w=3){return cloudPaths(type,cx,cy,sc,seed).map(d=>`<path d="${d}" fill="none" stroke="var(--line)" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}
+function deco(pts){return pts.map(([x,y,s])=>`<path d="${star(x,y,s)}" stroke="var(--line)" stroke-width="2.4" stroke-linecap="round"/>`).join('')}
+
+$('introSvg').innerHTML =
+  svgCloud('exp',170,95,.8,3)+svgCloud('con',580,100,.85,5)+svgCloud('per',380,195,.85,7)+svgCloud('cau',170,280,.72,11)+svgCloud('bal',590,280,.75,13)+
+  deco([[300,60,7],[470,300,6],[700,180,5],[60,170,5]])+
+  `<path d="M690 50 a22 22 0 1 0 22 30 a17 17 0 1 1 -22 -30Z" fill="var(--sun)" stroke="var(--line)" stroke-width="2.4" stroke-linejoin="round"/>`;
+
+/* ---------- 상태 ---------- */
+let st = {view:'intro',i:0,ans:{},sig:[]};
+const save=()=>{try{localStorage.setItem('opuana-cloud-test',JSON.stringify(st))}catch(e){}};
+
+function show(v){st.view=v;['intro','quiz','result'].forEach(x=>$(x).hidden=x!==v);window.scrollTo(0,0)}
+
+function renderQ(){
+  const q=Q[st.i];
+  $('barFill').style.width=((st.i+1)/Q.length*100)+'%';
+  $('count').textContent=`${st.i+1} / ${Q.length}`;
+  $('backBtn').style.visibility=st.i?'visible':'hidden';
+  $('qsec').textContent=q.s==='기질'?'1/3 · 평소의 나는':q.s==='회복'?'3/3 · 나의 쉬는 방식':'2/3 · 지난 일주일 동안 (오늘 포함 7일)';
+  $('qtext').textContent=q.t;
+  const cur=st.ans[st.i];
+  if(q.k==='sig'){
+    $('qbody').innerHTML=SIG.map(g=>`<div class="chipg"><h3>${g.n}</h3><div class="chips">${g.items.map(it=>`<button type="button" class="chip${st.sig.includes(it)?' on':''}" data-sig="${it}" aria-pressed="${st.sig.includes(it)}">${it}</button>`).join('')}</div></div>`).join('')+
+      `<button type="button" class="btn next" id="sigNext">${st.sig.length?'다음':'해당 없음, 다음'}</button>`;
+  } else if(q.k==='rec'){
+    $('qbody').innerHTML=`<div class="opts pair">${q.o.map(([b,s],j)=>`<button type="button" class="opt${cur===j?' on':''}" data-v="${j}"><b>${b}</b><span>${s}</span></button>`).join('')}</div>`;
+  } else {
+    const L=q.k==='str'?FREQ:LIK;
+    $('qbody').innerHTML=`<div class="opts">${L.map((t,j)=>`<button type="button" class="opt${cur===j?' on':''}" data-v="${j}"><span class="dot"></span>${t}</button>`).join('')}</div>`;
+  }
+}
+function answer(v){st.ans[st.i]=v;save();
+  setTimeout(()=>{if(st.i<Q.length-1){st.i++;renderQ()}else finish()},150)}
+
+$('qbody').addEventListener('click',e=>{
+  const s=e.target.closest('[data-sig]');
+  if(s){const it=s.dataset.sig;st.sig=st.sig.includes(it)?st.sig.filter(x=>x!==it):[...st.sig,it];renderQ();return}
+  if(e.target.closest('#sigNext')){st.ans[st.i]=1;answer(1);return}
+  const o=e.target.closest('[data-v]');
+  if(o){o.parentNode.querySelectorAll('.opt').forEach(b=>b.classList.remove('on'));o.classList.add('on');answer(+o.dataset.v)}
+});
+$('backBtn').addEventListener('click',()=>{if(st.i>0){st.i--;renderQ()}});
+$('startBtn').addEventListener('click',()=>{st={view:'quiz',i:0,ans:{},sig:[]};show('quiz');renderQ()});
+$('againBtn').addEventListener('click',()=>{st={view:'intro',i:0,ans:{},sig:[]};save();show('intro')});
+
+/* ---------- 채점 ---------- */
+function score(){
+  const ax={exp:0,cau:0,con:0,per:0};let str=0;const rec={};
+  Q.forEach((q,i)=>{const v=st.ans[i];if(v==null)return;
+    if(q.a)ax[q.a]+=q.r?4-v:v;
+    else if(q.k==='str')str+=q.r?4-v:v;
+    else if(q.k==='rec')rec[q.id]=v});
+  Object.keys(ax).forEach(k=>ax[k]=Math.round(ax[k]/16*100));
+  const order=Object.keys(ax).sort((a,b)=>ax[b]-ax[a]);
+  const spread=ax[order[0]]-ax[order[3]];
+  const type=spread<15?'bal':order[0];
+  const w=str<=4?0:str<=8?1:str<=12?2:str<=16?3:4;
+  const ch={body:0,mind:0,act:0};SIG.forEach(g=>g.items.forEach(it=>{if(st.sig.includes(it))ch[g.g]++}));
+  return {ax,order,type,str,w,ch,rec};
+}
+
+/* ---------- 결과 ---------- */
+let R;
+function finish(){R=score();st.view='result';save();renderResult();show('result')}
+function renderResult(){
+  const {ax,order,type,w,ch,rec}=R,T=TY[type];
+  $('resSvg').innerHTML=svgCloud(type,260,120,1.45,type.length*7+3,3.4)+deco([[70,50,7],[455,60,6],[430,200,5]]);
+  $('rName').textContent=T.n;
+  $('rTag').textContent=T.tag;
+  $('rKw').innerHTML=T.kw.map(k=>`<span class="kw">${k}</span>`).join('');
+  $('rWeather').textContent='지난 일주일 마음 날씨 · '+WX[w].n;
+  $('rAbout').textContent=T.about;
+  const sec=type==='bal'?order[0]:order[1];
+  $('rSecond').textContent=(type==='bal'?AX[sec].sec.replace('두 번째로 높은 건','그중 가장 높은 건'):AX[sec].sec);
+  $('rMeme').textContent=T.meme;
+  $('rGoodN').textContent=T.good[0];$('rGoodT').textContent=T.good[1];
+  $('rCareN').textContent=T.care[0];$('rCareT').textContent=T.care[1];
+
+  $('rAxes').innerHTML=['exp','cau','con','per'].map(k=>{const v=ax[k],lv=v<40?0:v<=65?1:2;
+    return `<div class="ax${k===order[0]&&type!=='bal'?' top1':''}"><div class="top"><b>${AX[k].n}</b><span>${v} · ${['낮은 편','중간','높은 편'][lv]}</span></div><div class="track"><i style="width:${Math.max(v,3)}%"></i></div><p>${AX[k].lv[lv]}</p></div>`}).join('');
+  $('rStr').innerHTML=T.str.map(x=>`<li>${x}</li>`).join('');
+  $('rWhen').innerHTML=T.when.map(x=>`<li>${x}</li>`).join('');
+  $('rLooks').textContent=T.looks.replace(/^스트레스가 쌓이면 /,'');$('rTrap').textContent=T.trap;
+  $('rGauge').innerHTML=WX.map((x,j)=>`<div class="${j===w?'on':''}">${x.n}</div>`).join('');
+  $('rWText').textContent=WX[w].t;
+  const tot=ch.body+ch.mind+ch.act,mx=Math.max(ch.body,ch.mind,ch.act);
+  $('rChan').innerHTML=[['body','몸'],['mind','마음'],['act','행동']].map(([k,n])=>`<div class="${tot&&ch[k]===mx?'on':''}"><b>${ch[k]}</b>${n}</div>`).join('');
+  $('rChanText').textContent=tot?[['body'],['mind'],['act']].filter(([k])=>ch[k]===mx).map(([k])=>CH[k]).join(' '):CH.none;
+  const band=w<=1?0:w===2?1:2;
+  $('rTipH').textContent=`지금 날씨의 ${T.n}에게`;$('rTip').textContent=TIP[type][band];
+  const W=WAYS[type],first=FIRST[type][band];
+  $('rWaysH').textContent=`${T.n}을 위한 스트레스 해소법`;
+  $('rWaysLead').textContent=WLEAD[type];
+  $('rWays').innerHTML=W.ways.map((x,j)=>`<div class="way${j===first?' first':''}">${j===first?'<span class="badge">지금 날씨엔 이것부터</span>':''}<h3>${x[0]}</h3><p class="why">${x[1]}</p><p class="how">${x[2]}</p></div>`).join('');
+  $('rAvoid').innerHTML=W.avoid.map(x=>`<li>${x}</li>`).join('');
+  $('qName').textContent=`"${T.n}"`;
+  $('rStyle').textContent=(rec.who===1?'함께 충전하는 편이에요. 루틴 뒤에 적은 한 줄을 가까운 사람에게 보내 봐도 좋아요.':'혼자 충전하는 편이에요. 이 3분은 문을 닫고 온전히 나만의 시간으로 지켜 주세요.');
+  const breath=rec.body===0?['숨 쉬며 어깨 털기','들이쉬며 어깨를 귀 쪽으로 올리고, 길게 내쉬며 툭 떨어뜨려요. 네 번.']:['4초 들이쉬고 6초 내쉬기','코로 4초 들이쉬고, 입으로 6초 천천히 내쉬어요. 여섯 번이면 1분이에요.'];
+  const mind=rec.mind===1?['한 단어로 말하고 쉬기','오늘 기분을 한 단어로 말해 보고, 눈을 감고 숨을 세 번 쉬어요.']:['마음 한 줄 적기',T.line];
+  $('rSteps').innerHTML=[['1분','바르기','세안 직후, 첫 단계 세럼을 손바닥에 덜어 얼굴을 감싸요. 손의 온도와 촉감에만 집중해요.'],['1분',...breath],['1분',...mind]].map(([m,b,t])=>`<div class="step"><div class="min">${m}</div><div><b>${b}</b>${t}</div></div>`).join('');
+  $('rAffirm').textContent='“'+T.aff+'”';
+  $('rCode').textContent=`[나의 마음 구름] ${T.n} · 지난 일주일 날씨 ${WX[w].n}\n새로움 ${ax.exp} · 살핌 ${ax.cau} · 사람 ${ax.con} · 끝까지 ${ax.per}\n신호 몸 ${ch.body} · 마음 ${ch.mind} · 행동 ${ch.act}`;
+  drawStory();
+}
+
+/* ---------- 스토리 이미지 (1080x1920) ---------- */
+function wrapText(g,text,x,y,maxW,lh){
+  const words=text.split(' ');let line='';let curY=y;
+  for(let i=0;i<words.length;i++){
+    const test=line+words[i]+' ';
+    if(g.measureText(test).width>maxW&&i>0){g.fillText(line.trim(),x,curY);line=words[i]+' ';curY+=lh}
+    else line=test;
+  }
+  g.fillText(line.trim(),x,curY);
+}
+function drawStory(){
+  const {ax,type}=R,T=TY[type],c=document.createElement('canvas');c.width=1080;c.height=1920;
+  const g=c.getContext('2d'),ink='#43302E';
+  const go=()=>{
+    g.fillStyle='#BCD3E6';g.fillRect(0,0,1080,1060);
+    g.fillStyle='#FAF8F4';g.fillRect(0,1060,1080,860);
+    g.strokeStyle=ink;g.lineWidth=7;g.lineCap='round';g.lineJoin='round';
+    g.save();g.translate(540,460);g.scale(2.4,2.4);g.translate(-260,-120);
+    cloudPaths(type,260,120,1,type.length*7+3).forEach(d=>g.stroke(new Path2D(d)));
+    g.restore();
+    [[140,220,16],[930,260,13],[880,720,11]].forEach(([x,y,s])=>g.stroke(new Path2D(star(x,y,s))));
+    g.fillStyle=ink;g.textAlign='center';
+    g.font='500 40px "Noto Sans KR",sans-serif';g.fillText('나의 마음 구름 유형은',540,145);
+    g.font='700 116px "Gowun Batang",serif';g.fillText(T.n,540,810);
+    let fs=50;do{g.font=fs+'px "Poor Story",cursive';fs-=2}while(g.measureText(T.tag).width>920&&fs>30);
+    g.fillText(T.tag,540,890);
+
+    // 해시태그 키워드 칩
+    g.font='700 32px "Noto Sans KR",sans-serif';
+    const kwText=T.kw.join('   ');
+    g.fillText(kwText,540,975);
+
+    // 밈 한 줄 박스
+    g.fillStyle='#FFFFFF';rr(g,90,1110,900,155,24);
+    g.fillStyle='#7A6461';g.font='700 28px "Noto Sans KR",sans-serif';g.fillText('지칠 때 내 모습',540,1160);
+    g.fillStyle=ink;g.font='500 33px "Noto Sans KR",sans-serif';
+    wrapText(g,T.meme,540,1212,820,44);
+
+    // 4축 그래프
+    g.textAlign='left';
+    [['새로움을 찾는 힘',ax.exp],['미리 살피는 힘',ax.cau],['사람에게서 얻는 힘',ax.con],['끝까지 가는 힘',ax.per]].forEach(([n,v],i)=>{
+      const y=1340+i*92;g.font='500 34px "Noto Sans KR",sans-serif';g.fillStyle=ink;g.fillText(n,110,y);
+      g.textAlign='right';g.fillText(v,970,y);g.textAlign='left';
+      g.fillStyle='#E3ECF4';rr(g,110,y+16,860,22,11);g.fillStyle=ink;rr(g,110,y+16,Math.max(860*v/100,22),22,11);
+    });
+
+    // 하단 CTA
+    g.textAlign='center';g.fillStyle=ink;rr(g,110,1735,860,130,65);
+    g.fillStyle='#F7E3A0';g.font='700 42px "Noto Sans KR",sans-serif';g.fillText('나의 마음 구름 유형, 나도 해 보기',540,1792);
+    g.font='500 32px "Noto Sans KR",sans-serif';g.fillStyle='#FAF8F4';g.fillText('@opuana_official 프로필 링크에서',540,1840);
+    $('storyImg').src=c.toDataURL('image/jpeg',.92);
+  };
+  (document.fonts?.ready||Promise.resolve()).then(()=>Promise.all(['700 116px "Gowun Batang"','50px "Poor Story"','500 34px "Noto Sans KR"','700 42px "Noto Sans KR"'].map(f=>document.fonts?.load(f).catch(()=>{})))).then(go,go);
+}
+function rr(g,x,y,w,h,r=h/2){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.fill()}
+
+/* ---------- 복사·저장 (모바일 인앱 호환) ---------- */
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200)}
+async function copyText(txt,msg){
+  try{
+    if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(txt);toast(msg);return true}
+  }catch(e){}
+  try{
+    const ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);
+    toast(msg);return true;
+  }catch(e){return false}
+}
+$('copyBtn').addEventListener('click',()=>copyText($('rCode').textContent,'결과를 복사했어요. 카카오 채팅에 붙여 넣어 주세요!'));
+$('linkBtn').addEventListener('click',()=>copyText(location.href,'테스트 링크를 복사했어요!'));
+$('quickBtn').addEventListener('click',()=>{if(!R)return;copyText(TY[R.type].n,`"${TY[R.type].n}" 복사 완료! 채팅창에 붙여 넣어 주세요.`)});
+
+$('saveBtn').addEventListener('click',async()=>{
+  if(!R)return;
+  const src=$('storyImg').src,fname=`나의마음구름_${TY[R.type].n}.jpg`;
+  try{
+    const b=await (await fetch(src)).blob();
+    const file=new File([b],fname,{type:'image/jpeg'});
+    if(navigator.canShare?.({files:[file]})){
+      await navigator.share({files:[file],title:'나의 마음 구름 유형'});return;
+    }
+    const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fname;
+    document.body.appendChild(a);a.click();document.body.removeChild(a);
+    toast('이미지를 저장했어요!');
+  }catch(e){
+    toast('위 이미지를 길게 눌러 사진 앱에 저장해 주세요!');
+  }
+});
+
+/* ---------- 시작 ---------- */
+function boot(){
+  let saved=null;
+  try{saved=JSON.parse(localStorage.getItem('opuana-cloud-test')||'null')}catch(e){}
+  if(saved&&saved.ans){
+    st={view:saved.view||'intro',i:saved.i||0,ans:saved.ans||{},sig:saved.sig||[]};
+    if(st.view==='result'&&Object.keys(st.ans).length>=Q.length){R=score();renderResult();show('result');return}
+    if(st.view==='quiz'){show('quiz');renderQ();return}
+  }
+  show('intro');
+}
+boot();
+}
+</script>
+</body>
+</html>
